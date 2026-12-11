@@ -20,7 +20,7 @@
 -  **[dVPN](https://github.com/ResiduosCodeur/dVPN)** — Decentralized VPN with P2P Networking and Blockchain incentives using Golang and Solidity.
 -  **[TrackIt](https://github.com/ResiduosCodeur/Trackit)** — Expense sharing and group settlement platform.
 -  **[PayPath](https://github.com/ResiduosCodeur/PayPath)** — A platform to suggest a suitable SDLC model to build a payment platform based on the requirements.
--  **[Chunked Prefill Simulator](https://github.com/ResiduosCodeur/CC_p)** — Simulation and comparison of Chunked Prefill and Normal Prefill in LLMs.
+-  **[Chunked Prefill Simulator](https://github.com/ashwin23761/CC_p)** — Simulation and comparison of Chunked Prefill and Normal Prefill in LLMs.
 
 ---
 ## 📊 GitHub Stats
