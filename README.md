@@ -8,7 +8,8 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Science student • Full-stack • Systems • AI
+- 🎓 Computer Science student at NITK
+- 🖥️ Full-stack • Systems • AI
 - 🤖 Exploring ML
 
 ---
