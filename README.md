@@ -9,18 +9,19 @@
 ## 🚀 About Me
 
 - 🎓 Computer Science student at NITK
-- 🖥️ Full-stack • Systems • AI
+- 🖥️ Interested in Full-stack • Systems • AI
 - 🤖 Exploring ML
 
 ---
 
 ## 📌 Projects
 
--  **[Lockbox](https://github.com/ResiduosCodeur/Lockbox)** — Secure file encryption tool in Rust.
--  **[dVPN](https://github.com/ResiduosCodeur/dVPN)** — Decentralized VPN with P2P Networking and Blockchain incentives using Golang and Solidity.
--  **[TrackIt web](https://github.com/ResiduosCodeur/Trackit) & [TrackIt mobile](https://github.com/ResiduosCodeur/Trackit_mobile)** — Expense sharing and group settlement platform.
--  **[PayPath](https://github.com/ResiduosCodeur/PayPath)** — A platform to suggest a suitable SDLC model to build a payment platform based on the requirements.
--  **[Chunked Prefill Simulator](https://github.com/ashwin23761/CC_p)** — Simulation and comparison of Chunked Prefill and Normal Prefill in LLMs.
+
+- 🌐 **[dVPN](https://github.com/ResiduosCodeur/dVPN)** — Decentralized VPN with P2P Networking and Blockchain incentives using Golang and Solidity.
+- 💰 **[TrackIt web](https://github.com/ResiduosCodeur/Trackit) & [TrackIt mobile](https://github.com/ResiduosCodeur/Trackit_mobile)** — Expense sharing and group settlement platform.
+- 🔒 **[Lockbox](https://github.com/ResiduosCodeur/Lockbox)** — Secure file encryption tool in Rust.
+- 💳 **[PayPath](https://github.com/ResiduosCodeur/PayPath)** — A platform to suggest a suitable SDLC model to build a payment platform based on the requirements.
+- 💻 **[Chunked Prefill Simulator](https://github.com/ashwin23761/CC_p)** — Simulation and comparison of Chunked Prefill and Normal Prefill in LLMs.
 
 ---
 ## 📊 GitHub Stats
